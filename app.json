@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Data Viz Assistant",
+    "slug": "data-viz-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F7F8FA"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {}
+  }
+}

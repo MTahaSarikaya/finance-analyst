@@ -1,0 +1,14 @@
+{
+  "id": "nvda-001:unit:0",
+  "post_id": "nvda-001",
+  "raw_text": "The data center setup is still the story. Watching for the next guide-up, not chasing the candle.",
+  "opinion_unit_text": "The data center setup is still the story",
+  "topic": "data-center",
+  "aspect": "data-center",
+  "sentiment": "bullish",
+  "confidence_score": 0.86,
+  "evidence_span": {"start": 0, "end": 40, "text": "The data center setup is still the story"},
+  "evidence_reason": "The phrase explicitly presents the data-center setup as the favorable focal point.",
+  "classification_status": "supported",
+  "low_confidence_flag": false
+}

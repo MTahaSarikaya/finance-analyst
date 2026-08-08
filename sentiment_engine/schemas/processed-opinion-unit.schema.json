@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProcessedOpinionUnit",
+  "type": "object",
+  "required": ["id", "post_id", "raw_text", "opinion_unit_text", "sentiment", "confidence_score", "classification_status", "low_confidence_flag"],
+  "properties": {
+    "id": {"type": "string"},
+    "post_id": {"type": "string"},
+    "raw_text": {"type": "string"},
+    "opinion_unit_text": {"type": "string"},
+    "topic": {"type": ["string", "null"]},
+    "aspect": {"type": ["string", "null"]},
+    "sentiment": {"enum": ["bullish", "bearish", "neutral", "unclassified"]},
+    "confidence_score": {"type": "number", "minimum": 0, "maximum": 1},
+    "evidence_span": {"type": ["object", "null"], "properties": {"start": {"type": "integer"}, "end": {"type": "integer"}, "text": {"type": "string"}}, "required": ["start", "end", "text"]},
+    "evidence_reason": {"type": ["string", "null"]},
+    "classification_status": {"enum": ["supported", "low_confidence", "unclassified", "invalid"]},
+    "low_confidence_flag": {"type": "boolean"}
+  }
+}

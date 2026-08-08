@@ -1,0 +1,15 @@
+{
+  "post_id": "nvda-004",
+  "asset_symbol": "NVDA",
+  "claim_detected": true,
+  "claim_text": "Pricing is too high because the business is struggling.",
+  "claim_category": "pricing_or_cost_pressure",
+  "mapped_financial_dimensions": ["margins", "pricing", "cost_pressure"],
+  "financial_alignment": "insufficient_financial_evidence",
+  "evidence_metrics": [],
+  "evidence_explanation": "Pricing commentary and margin/cost evidence are insufficient to evaluate the claim.",
+  "evidence_period": null,
+  "evidence_source_ids": [],
+  "analysis_confidence": 0.32,
+  "evidence_explanation_source": "deterministic_rule"
+}
